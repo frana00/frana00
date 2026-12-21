@@ -1,115 +1,78 @@
-# ¡Hola! Soy Fran 👋
+# Hola, soy Fran 👋
 
-<div align="center">
+**Data Analytics · Business Intelligence · Data Engineering**
 
-**Construyo software que negocios reales usan a diario** · Full-Stack · Datos
+Soy ingeniera informática y curso el Máster en Análisis y Visualización de Datos Masivos en la UNIR. Trabajo en la gestión de una consulta médica y desarrollo herramientas para el sector salud. Me interesa especialmente lo que ocurre entre registrar un dato y usarlo para tomar una decisión.
 
-[![GitHub](https://img.shields.io/badge/GitHub-frana00-181717?style=for-the-badge&logo=github)](https://github.com/frana00)
+[English version](#english) · [LinkedIn](https://linkedin.com/in/mariaillanes)
 
-</div>
+## ¿Cuánto queda por cobrar en una consulta veterinaria?
 
----
+**[CRM veterinario](https://github.com/frana00/crm-veterinario-docs) · PostgreSQL · Supabase · Proyecto en producción**
 
-## 🎓 Sobre mí
+Desarrollé un sistema que conecta las atenciones con sus comprobantes y pagos. El panel muestra el resumen financiero del mes y permite identificar cobros pendientes. Una de las claves es distinguir una atención sin pagar de otra que ya recibió un abono.
 
-Graduada en Ingeniería Informática y actualmente cursando el **Máster Universitario en Análisis y Visualización de Datos Masivos (Visual Analytics & Big Data)** en la [UNIR](https://www.unir.net/ingenieria/master-visual-analytics-big-data/).
+| Ejemplo ilustrativo en CLP | Total | Abonos | Saldo |
+| :--- | ---: | ---: | ---: |
+| Consulta | $30.000 | $30.000 | $0 |
+| Exámenes | $45.000 | $20.000 | $25.000 |
+| Control | $20.000 | $0 | $20.000 |
+| **Total** | **$95.000** | **$50.000** | **$45.000** |
 
-Me apasiona transformar datos en decisiones y construir aplicaciones que realmente resuelvan problemas. Combino mi formación en análisis de datos con desarrollo full-stack para crear soluciones completas — desde el modelo de datos hasta la interfaz de usuario.
+Si solo revisara las atenciones sin pago, encontraría $20.000 pendientes. Al incluir los abonos parciales, el saldo por cobrar sube a **$45.000**. Las cifras son ficticias.
 
-Cuando no estoy programando, probablemente estoy nadando 🏊‍♀️ o tomando café ☕.
+<details>
+<summary><strong>Ver la consulta SQL del ejemplo</strong></summary>
 
-## 🛠️ Tech Stack
+En este ejemplo, una atención puede recibir varios pagos. Primero sumo los abonos por atención para evitar duplicar el importe original. Con un `LEFT JOIN` también conservo las atenciones sin pagos.
 
-<div align="center">
+~~~sql
+WITH atenciones (id, servicio, importe) AS (
+    VALUES (1, 'Consulta', 30000),
+           (2, 'Exámenes', 45000),
+           (3, 'Control', 20000)
+), pagos (atencion_id, monto) AS (
+    VALUES (1, 30000), (2, 15000), (2, 5000)
+), abonos AS (
+    SELECT atencion_id, SUM(monto) AS pagado
+    FROM pagos
+    GROUP BY atencion_id
+)
+SELECT a.servicio, a.importe,
+       COALESCE(b.pagado, 0) AS abonos,
+       a.importe - COALESCE(b.pagado, 0) AS saldo
+FROM atenciones AS a
+LEFT JOIN abonos AS b ON b.atencion_id = a.id
+ORDER BY a.id;
+~~~
 
-**Lenguajes**
+</details>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+## ¿Dos bases de datos cuentan lo mismo?
 
-**Frontend**
+**[Estaciones de servicio](https://github.com/frana00/BDAGrupal) · Python · MySQL · MongoDB · Proyecto académico en equipo**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+En este proyecto migramos datos de empresas, estaciones y precios de combustible. El [proceso de carga](https://github.com/frana00/BDAGrupal/blob/master/app/main.py) trabaja en lotes de hasta 5.000 registros y actualiza los que ya existen según su identificador.
 
-**Backend & Data**
+Al revisar [las dos consultas](https://github.com/frana00/BDAGrupal/blob/master/app/querys.py) para encontrar la empresa con más estaciones terrestres, detecté dos diferencias que pueden cambiar el resultado.
 
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+| Criterio | MySQL | MongoDB |
+| :--- | :--- | :--- |
+| Estaciones incluidas | Solo terrestres | Todos los tipos |
+| Agrupación | Nombre de empresa | Identificador de empresa |
 
-</div>
+Para validar la migración, aplicaría el mismo filtro en ambas bases y compararía los recuentos por identificador de empresa. Dos consultas pueden devolver el mismo ganador aunque los totales sean distintos.
 
-## 🚀 Proyectos destacados
+## Otros proyectos
 
-### 🐾 CRM Veterinario
+- [IPMD Study Hub](https://ipmd.vercel.app/) · Herramienta interactiva que creé para estudiar el procesamiento masivo de datos.
+- [Dogs Finder](https://github.com/frana00/dogs-finder) · Aplicación móvil para localizar perros perdidos mediante alertas georreferenciadas. Desarrollé el frontend con React Native y Expo como trabajo de fin de grado.
 
-Plataforma integral de gestión para clínicas veterinarias, desarrollada con **React + TypeScript + Supabase**.
+## English
 
-Gestión completa de clientes, mascotas, citas, fichas clínicas, recetas, presupuestos, facturación, notificaciones y más — todo en una interfaz moderna y responsiva.
+**Hi, I'm Fran.** I'm a computer engineer based in Santiago, Chile, pursuing a master's degree in Visual Analytics and Big Data at UNIR. My background in medical practice administration shapes how I approach data quality, reporting and business intelligence.
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><strong>🖥️ Desktop</strong></td>
-      <td align="center"><strong>📱 Móvil</strong></td>
-    </tr>
-    <tr>
-      <td><img src="assets/screenshots/crm-dashboard.png" alt="CRM Desktop" width="600" /></td>
-      <td><img src="assets/screenshots/crm-mobile.png" alt="CRM Mobile" width="200" /></td>
-    </tr>
-  </table>
-</div>
+- **[Veterinary CRM](https://github.com/frana00/crm-veterinario-docs)** · I built a system that tracks visits, billing records and payments. The SQL example above uses fictional data to show how partial payments affect outstanding balances.
+- **[Fuel station data](https://github.com/frana00/BDAGrupal)** · In a university team project, we migrated data from MySQL to MongoDB using Python. My review highlights how different filters and grouping keys can affect the results.
 
-**Tech:** React · TypeScript · Vite · Supabase · PostgreSQL
-
-### 📚 [IPMD Study Hub](https://ipmd.vercel.app/)
-
-Plataforma interactiva de estudio diseñada para masterizar conceptos de **Ingeniería de Procesado Masivo de Datos**. Una herramienta clave para mi formación en el Máster, integrando síntesis visuales y bases técnicas sobre Big Data.
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><strong>🖥️ Desktop</strong></td>
-      <td align="center"><strong>📱 Móvil</strong></td>
-    </tr>
-    <tr>
-      <td><img src="assets/screenshots/ipmd-desktop.png" alt="IPMD Desktop" width="600" /></td>
-      <td><img src="assets/screenshots/ipmd-mobile.png" alt="IPMD Mobile" width="200" /></td>
-    </tr>
-  </table>
-</div>
-
-**Tech:** React · Vite · SVG Architecture · Vercel
-
-## 📂 Otros proyectos
-
-| Proyecto | Descripción | Tech |
-|----------|-------------|------|
-| [Design Patterns](https://github.com/frana00/design-patterns) | Patrones de diseño con ejemplos prácticos | Java |
-| [TFG — Perros Perdidos](https://github.com/frana00/dogs-finder) ✅ | App móvil para reporte y búsqueda de perros extraviados | React Native · Expo |
-
-## 🛠️ Qué hago
-
-- 🏥 Sistemas de gestión para clínicas y negocios de servicios — de la base de datos a la interfaz, en producción
-- 📱 Apps móviles con React Native
-- 📊 Análisis y visualización de datos (Máster en Visual Analytics, UNIR)
-- 🎯 Foco en UX: que la persona que lo usa no necesite manual
-
-## 📫 ¿Hablamos?
-
-¿Tienes un proyecto interesante, una idea o simplemente quieres charlar sobre datos y tecnología?  
-No dudes en contactarme.
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:frana00@gmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/frana00)
-
----
-
-<div align="center">
-<sub>Hecho con café y curiosidad ☕✨</sub>
-</div>
+[LinkedIn](https://linkedin.com/in/mariaillanes) · Santiago, Chile
