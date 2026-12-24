@@ -16,6 +16,16 @@ Entre junio de 2025 y junio de 2026, las cirugías pendientes no GES aumentaron 
 
 Extraje diez tablas de cinco informes del MINSAL con Python y comparé los cortes con SQLite. Para comprobar la extracción, verifiqué que la suma de los registros de cada servicio coincidiera con el total nacional en cada tabla.
 
+## Marketing digital · ¿El clic más barato consigue más clientes?
+
+En esta **simulación de campañas publicitarias**, prospección consiguió 450 sesiones con clic en WhatsApp y 10 clientes. Búsqueda consiguió 240 sesiones con clic y 40 clientes. El costo por cliente fue de **$45.000 en prospección frente a $15.000 en búsqueda**.
+
+**[Explorar el panel y simular un cambio de presupuesto](https://frana00.github.io/marketing-conversiones/)** · [Análisis](https://github.com/frana00/marketing-conversiones) · [Python y pandas](https://github.com/frana00/marketing-conversiones/blob/main/analizar.py) · [SQL](https://github.com/frana00/marketing-conversiones/blob/main/embudo.sql)
+
+[![Del clic al cliente. Simulación de marketing con 790 sesiones con clic en WhatsApp, 360 conversaciones y 62 clientes.](https://raw.githubusercontent.com/frana00/marketing-conversiones/main/panel.png)](https://frana00.github.io/marketing-conversiones/)
+
+Para medir el embudo, agrupé los clics repetidos por sesión y crucé los eventos web con las conversaciones y ventas del CRM. El panel permite comparar campañas, páginas de destino y escenarios de inversión en pesos chilenos.
+
 ## Clínica veterinaria · ¿Por qué aumentó el saldo pendiente si entraron $360.000 en junio?
 
 Desarrollé un CRM veterinario que registra atenciones, comprobantes y pagos. Para mostrar cómo reconstruir el cierre de cada mes, preparé una **simulación con datos ficticios en pesos chilenos**.
@@ -66,6 +76,7 @@ Ambas consultas podrían señalar a la misma empresa y aun así contar estacione
 I'm a computer engineer based in Santiago, Chile. I manage day-to-day operations at a medical practice, build healthcare software and study data analytics and visualization at UNIR.
 
 - **[Chile’s public health waiting lists](https://frana00.github.io/espera-no-ges-chile/)** · I used Python and SQL to compare five quarterly Ministry of Health reports. The national median wait for surgery fell by 20 days, yet both the median and the number of pending requests rose in 9 of 29 health services. [Data and methods](https://github.com/frana00/espera-no-ges-chile).
+- **[Digital marketing dashboard](https://frana00.github.io/marketing-conversiones/)** · I combined simulated ad spend, web events and CRM sales using pandas and SQLite. The campaign with the cheapest WhatsApp clicks cost three times as much per customer as search. [Analysis and code](https://github.com/frana00/marketing-conversiones).
 - **[Veterinary clinic dashboard](https://frana00.github.io/crm-veterinario-docs/)** · Using fictional billing data, I reconstructed six monthly balances in SQL and Python. Partially paid invoices accounted for 55.3% of June’s outstanding balance. [View the analysis and Power BI project](https://github.com/frana00/crm-veterinario-docs#english).
 - **[Fuel station data migration](https://github.com/frana00/BDAGrupal)** · In a university team project, we migrated data from MySQL to MongoDB using Python. I identified differences in filtering and grouping that could change the station counts.
 
