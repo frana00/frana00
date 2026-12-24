@@ -1,4 +1,4 @@
-# María Illanes · Data Analyst & Business Intelligence
+# Data Analyst & Business Intelligence
 
 Soy ingeniera informática en Santiago de Chile. Trabajo en la gestión de una consulta médica y desarrollo software para el sector salud. En mis proyectos de análisis investigo preguntas que surgen en la operación diaria, desde cuánto queda por cobrar hasta por qué dos informes entregan cifras distintas.
 
@@ -6,13 +6,13 @@ Soy ingeniera informática en Santiago de Chile. Trabajo en la gestión de una c
 
 ![SQL](https://img.shields.io/badge/SQL-285477?style=flat&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-336C92?style=flat&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-443B76?style=flat&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-806000?style=flat) ![MySQL](https://img.shields.io/badge/MySQL-17637B?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-176C55?style=flat&logo=mongodb&logoColor=white)
 
-## VetZoo · ¿Por qué aumentó el saldo pendiente si entraron $360.000 en junio?
+## Clínica veterinaria · ¿Por qué aumentó el saldo pendiente si entraron $360.000 en junio?
 
 Desarrollé un CRM veterinario que registra atenciones, comprobantes y pagos. Para mostrar cómo reconstruir el cierre de cada mes, preparé una **simulación con datos ficticios en pesos chilenos**.
 
 **[Explorar el dashboard interactivo ↗](https://frana00.github.io/crm-veterinario-docs/)** · [Ver el análisis](https://github.com/frana00/crm-veterinario-docs) · [SQL](https://github.com/frana00/crm-veterinario-docs/blob/main/cobros.sql) · [Python](https://github.com/frana00/crm-veterinario-docs/blob/main/analisis.ipynb) · [Power BI ↓ ZIP](https://github.com/frana00/crm-veterinario-docs/raw/refs/heads/main/Cobros-PowerBI.zip)
 
-[![Resumen de cobros ficticios de VetZoo. Junio cierra con $380.000 pendientes, de los cuales $160.000 corresponden a meses anteriores. Abrir el dashboard interactivo.](https://raw.githubusercontent.com/frana00/crm-veterinario-docs/main/panel.png)](https://frana00.github.io/crm-veterinario-docs/)
+[![Resumen de cobros ficticios de una clínica veterinaria. Junio cierra con $380.000 pendientes, de los cuales $160.000 corresponden a meses anteriores. Abrir el dashboard interactivo.](./cobros.svg)](https://frana00.github.io/crm-veterinario-docs/)
 
 En junio se emitieron $500.000 y se recibieron $360.000. Así, el saldo por cobrar pasó de $240.000 a **$380.000**. Si el equipo revisara solo los comprobantes sin ningún pago, dejaría fuera el **55,3 % del saldo pendiente**.
 
@@ -53,9 +53,9 @@ Ambas consultas podrían señalar a la misma empresa y aun así contar estacione
 
 ## English
 
-I'm María Illanes, a computer engineer based in Santiago, Chile. I manage day-to-day operations at a medical practice, build healthcare software and study data analytics and visualization at UNIR.
+I'm a computer engineer based in Santiago, Chile. I manage day-to-day operations at a medical practice, build healthcare software and study data analytics and visualization at UNIR.
 
-- **[VetZoo dashboard](https://frana00.github.io/crm-veterinario-docs/)** · Using fictional billing data, I reconstructed six monthly balances in SQL and Python. Partially paid invoices accounted for 55.3% of June’s outstanding balance. [View the analysis and Power BI project](https://github.com/frana00/crm-veterinario-docs#english).
+- **[Veterinary clinic dashboard](https://frana00.github.io/crm-veterinario-docs/)** · Using fictional billing data, I reconstructed six monthly balances in SQL and Python. Partially paid invoices accounted for 55.3% of June’s outstanding balance. [View the analysis and Power BI project](https://github.com/frana00/crm-veterinario-docs#english).
 - **[Fuel station data migration](https://github.com/frana00/BDAGrupal)** · In a university team project, we migrated data from MySQL to MongoDB using Python. I identified differences in filtering and grouping that could change the station counts.
 
-[LinkedIn · María Illanes](https://linkedin.com/in/mariaillanes)
+[LinkedIn](https://linkedin.com/in/mariaillanes)
