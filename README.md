@@ -1,42 +1,115 @@
-[![Análisis de datos y Business Intelligence · Abrir portfolio](cordillera-perfil.png)](https://frana00.github.io/)
+# ¡Hola! Soy Fran 👋
 
-**[Ver mi portfolio ↗](https://frana00.github.io/)** · [Paneles interactivos](https://frana00.github.io/datos/) · [Desarrollo de software](https://frana00.github.io/desarrollo/)
+<div align="center">
 
-Soy ingeniera informática. Trabajo en la gestión de una consulta médica y desarrollo software para el sector salud. Analizo preguntas que surgen en el trabajo diario, desde cuánto queda por cobrar al cierre del mes hasta por qué dos informes dan cifras distintas.
+**Data Analytics · Full-Stack Development · Visual Analytics**
 
-Trabajo con **SQL, Python, pandas y Power BI**. Curso el Máster en Análisis y Visualización de Datos Masivos en la UNIR.
+[![GitHub](https://img.shields.io/badge/GitHub-frana00-181717?style=for-the-badge&logo=github)](https://github.com/frana00)
 
-## Listas de espera quirúrgica en Chile
+</div>
 
-Entre junio de 2025 y junio de 2026, la mediana nacional de espera bajó **20 días**, aunque las cirugías pendientes no GES aumentaron un **15,3 %**. ¿Qué pasó en cada Servicio de Salud?
+---
 
-Extraje diez tablas de cinco informes del MINSAL con Python, comprobé los totales y comparé los períodos con SQL. En **9 de los 29 servicios** aumentaron tanto la mediana de espera como el número de cirugías pendientes.
+## 🎓 Sobre mí
 
-[![Evolución de las cirugías pendientes y la mediana de espera en Chile. Abrir el panel interactivo.](https://raw.githubusercontent.com/frana00/espera-no-ges-chile/main/panel.png)](https://frana00.github.io/espera-no-ges-chile/)
+Graduada en Ingeniería Informática y actualmente cursando el **Máster Universitario en Análisis y Visualización de Datos Masivos (Visual Analytics & Big Data)** en la [UNIR](https://www.unir.net/ingenieria/master-visual-analytics-big-data/).
 
-**[Explorar el panel](https://frana00.github.io/espera-no-ges-chile/)** · [Código y fuentes](https://github.com/frana00/espera-no-ges-chile)
+Me apasiona transformar datos en decisiones y construir aplicaciones que realmente resuelvan problemas. Combino mi formación en análisis de datos con desarrollo full-stack para crear soluciones completas — desde el modelo de datos hasta la interfaz de usuario.
 
-## Otros análisis
+Cuando no estoy programando, probablemente estoy nadando 🏊‍♀️ o tomando café ☕.
 
-| Proyecto | Hallazgo | Recursos |
-| --- | --- | --- |
-| **Marketing digital** · Simulación | El costo por cliente fue de $15.000 en búsqueda y $45.000 en prospección. | [Panel](https://frana00.github.io/marketing-conversiones/) · [Código](https://github.com/frana00/marketing-conversiones) |
-| **Cobros veterinarios** · Simulación | Excluir los comprobantes con pagos parciales ocultaba el 55,3 % del saldo pendiente de junio. | [Panel](https://frana00.github.io/crm-veterinario-docs/) · [Código](https://github.com/frana00/crm-veterinario-docs) |
-| **Estaciones de servicio** · Proyecto grupal | Las consultas de MySQL y MongoDB usaban filtros y criterios de agrupación distintos. | [Código](https://github.com/frana00/BDAGrupal) |
+## 🛠️ Tech Stack
 
-## Desarrollo de software
+<div align="center">
 
-Desarrollé un CRM veterinario que reúne fichas clínicas, presupuestos y cobros. Usé ese flujo de trabajo para simular con datos ficticios cómo cambia el saldo de un comprobante cuando los abonos llegan en meses distintos.
+**Lenguajes**
 
-[Ver el CRM y otros proyectos de desarrollo ↗](https://frana00.github.io/desarrollo/#crm)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-<details>
-<summary><strong>English profile</strong></summary>
+**Frontend**
 
-I'm a computer engineer working in medical practice management and healthcare software development. I use SQL, Python, pandas and Power BI to investigate operational questions, from outstanding payments to surgical waiting times.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-In my [analysis of Chile’s surgical waiting lists](https://github.com/frana00/espera-no-ges-chile), I found that 9 of 29 health services saw both median waiting times and pending surgeries increase, even as the national median fell.
+**Backend & Data**
 
-[Portfolio](https://frana00.github.io/) · [Interactive dashboards](https://frana00.github.io/datos/) · [Software projects](https://frana00.github.io/desarrollo/)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-</details>
+</div>
+
+## 🚀 Proyectos destacados
+
+### 🐾 VetZoo — CRM Veterinario
+
+Plataforma integral de gestión para clínicas veterinarias, desarrollada con **React + TypeScript + Supabase**.
+
+Gestión completa de clientes, mascotas, citas, fichas clínicas, recetas, presupuestos, facturación, notificaciones y más — todo en una interfaz moderna y responsiva.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>🖥️ Desktop</strong></td>
+      <td align="center"><strong>📱 Móvil</strong></td>
+    </tr>
+    <tr>
+      <td><img src="assets/screenshots/vetzoo-dashboard.png" alt="VetZoo Desktop" width="600" /></td>
+      <td><img src="assets/screenshots/vetzoo-mobile.png" alt="VetZoo Mobile" width="200" /></td>
+    </tr>
+  </table>
+</div>
+
+**Tech:** React · TypeScript · Vite · Supabase · PostgreSQL
+
+### 📚 [IPMD Study Hub](https://ipmd.vercel.app/)
+
+Plataforma interactiva de estudio diseñada para masterizar conceptos de **Ingeniería de Procesado Masivo de Datos**. Una herramienta clave para mi formación en el Máster, integrando síntesis visuales y bases técnicas sobre Big Data.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>🖥️ Desktop</strong></td>
+      <td align="center"><strong>📱 Móvil</strong></td>
+    </tr>
+    <tr>
+      <td><img src="assets/screenshots/ipmd-desktop.png" alt="IPMD Desktop" width="600" /></td>
+      <td><img src="assets/screenshots/ipmd-mobile.png" alt="IPMD Mobile" width="200" /></td>
+    </tr>
+  </table>
+</div>
+
+**Tech:** React · Vite · SVG Architecture · Vercel
+
+## 📂 Otros proyectos
+
+| Proyecto | Descripción | Tech |
+|----------|-------------|------|
+| [Design Patterns](https://github.com/frana00/design-patterns) | Patrones de diseño con ejemplos prácticos | Java |
+| [TFG — Perros Perdidos](https://github.com/frana00/TFG-DogFinder) ✅ | App móvil para reporte y búsqueda de perros extraviados | React Native · Expo |
+| [**IPMD Study Hub**](https://ipmd.vercel.app/) | Dashboard de estudio interactivo sobre ecosistema Big Data | React · Vite |
+
+## 📊 Áreas de interés
+
+- 📈 Análisis y visualización de datos masivos
+- 🤖 Machine Learning & Data Science
+- 🌐 Desarrollo full-stack con enfoque en UX
+- 🏥 Software para el sector salud y veterinario
+
+## 📫 ¿Hablamos?
+
+¿Tienes un proyecto interesante, una idea o simplemente quieres charlar sobre datos y tecnología?  
+No dudes en contactarme.
+
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/frana00)
+
+---
+
+<div align="center">
+<sub>Hecho con café y curiosidad ☕✨</sub>
+</div>
