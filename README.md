@@ -6,6 +6,16 @@ Soy ingeniera informática en Santiago de Chile. Trabajo en la gestión de una c
 
 ![SQL](https://img.shields.io/badge/SQL-285477?style=flat&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-336C92?style=flat&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-443B76?style=flat&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-806000?style=flat) ![MySQL](https://img.shields.io/badge/MySQL-17637B?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-176C55?style=flat&logo=mongodb&logoColor=white)
 
+## Chile · ¿Por qué mirar más allá de la mediana de espera?
+
+Entre junio de 2025 y junio de 2026, las cirugías pendientes no GES aumentaron **15,3 %** y la mediana nacional bajó **20 días**. Al comparar los 29 Servicios de Salud, encontré que en **9 subieron ambos indicadores**.
+
+**[Explorar el panel](https://frana00.github.io/espera-no-ges-chile/)** · [Análisis y fuentes del MINSAL](https://github.com/frana00/espera-no-ges-chile) · [Python](https://github.com/frana00/espera-no-ges-chile/blob/main/generar.py) · [SQL](https://github.com/frana00/espera-no-ges-chile/blob/main/analisis.sql)
+
+[![Evolución de la lista quirúrgica no GES en Chile. La mediana bajó hasta diciembre de 2025 y luego repuntó 26 días.](https://raw.githubusercontent.com/frana00/espera-no-ges-chile/main/panel.png)](https://frana00.github.io/espera-no-ges-chile/)
+
+Extraje diez tablas de cinco informes del MINSAL con Python y comparé los cortes con SQLite. Para comprobar la extracción, verifiqué que la suma de los registros de cada servicio coincidiera con el total nacional en cada tabla.
+
 ## Clínica veterinaria · ¿Por qué aumentó el saldo pendiente si entraron $360.000 en junio?
 
 Desarrollé un CRM veterinario que registra atenciones, comprobantes y pagos. Para mostrar cómo reconstruir el cierre de cada mes, preparé una **simulación con datos ficticios en pesos chilenos**.
@@ -55,6 +65,7 @@ Ambas consultas podrían señalar a la misma empresa y aun así contar estacione
 
 I'm a computer engineer based in Santiago, Chile. I manage day-to-day operations at a medical practice, build healthcare software and study data analytics and visualization at UNIR.
 
+- **[Chile’s public health waiting lists](https://frana00.github.io/espera-no-ges-chile/)** · I used Python and SQL to compare five quarterly Ministry of Health reports. The national median wait for surgery fell by 20 days, yet both the median and the number of pending requests rose in 9 of 29 health services. [Data and methods](https://github.com/frana00/espera-no-ges-chile).
 - **[Veterinary clinic dashboard](https://frana00.github.io/crm-veterinario-docs/)** · Using fictional billing data, I reconstructed six monthly balances in SQL and Python. Partially paid invoices accounted for 55.3% of June’s outstanding balance. [View the analysis and Power BI project](https://github.com/frana00/crm-veterinario-docs#english).
 - **[Fuel station data migration](https://github.com/frana00/BDAGrupal)** · In a university team project, we migrated data from MySQL to MongoDB using Python. I identified differences in filtering and grouping that could change the station counts.
 
