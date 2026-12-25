@@ -20,6 +20,7 @@ Extraje diez tablas de cinco informes del MINSAL con Python, comprobé los total
 
 | Proyecto | Hallazgo | Recursos |
 | --- | --- | --- |
+| **Error y aprendizaje** · Datos públicos | Fallar más al principio parecía ayudar a mejorar. La ventaja desapareció al comparar personas con un nivel similar. | [Panel](https://frana00.github.io/error-y-aprendizaje/) · [Código](https://github.com/frana00/error-y-aprendizaje) |
 | **Marketing digital** · Simulación | El costo por cliente fue de $15.000 en búsqueda y $45.000 en prospección. | [Panel](https://frana00.github.io/marketing-conversiones/) · [Código](https://github.com/frana00/marketing-conversiones) |
 | **Cobros veterinarios** · Simulación | Excluir los comprobantes con pagos parciales ocultaba el 55,3 % del saldo pendiente de junio. | [Panel](https://frana00.github.io/crm-veterinario-docs/) · [Código](https://github.com/frana00/crm-veterinario-docs) |
 | **Estaciones de servicio** · Proyecto grupal | Las consultas de MySQL y MongoDB usaban filtros y criterios de agrupación distintos. | [Código](https://github.com/frana00/BDAGrupal) |
