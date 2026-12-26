@@ -1,48 +1,43 @@
-[![Análisis de datos y Business Intelligence · Abrir portfolio](cordillera-perfil.png)](https://frana00.github.io/)
+[![Desarrollo web y análisis de datos · Abrir portfolio](cabecera.png)](https://frana00.github.io/)
 
-**[Ver mi portfolio ↗](https://frana00.github.io/)** · [Paneles interactivos](https://frana00.github.io/datos/) · [Desarrollo de software](https://frana00.github.io/desarrollo/)
+**[Ver mi portfolio ↗](https://frana00.github.io/)** · [Desarrollo](https://frana00.github.io/desarrollo/) · [Datos](https://frana00.github.io/datos/)
 
-Soy ingeniera informática. Trabajo en la gestión de una consulta médica y desarrollo software para el sector salud. Analizo preguntas que surgen en el trabajo diario, desde cuánto queda por cobrar al cierre del mes hasta por qué dos informes dan cifras distintas.
+Soy ingeniera informática. Trabajo en la gestión de una consulta médica y desarrollo software para el sector salud. Me interesa el recorrido completo de un dato, desde que alguien lo registra en una aplicación hasta que aparece en un informe.
 
-Trabajo con **SQL, Python, pandas y Power BI**. Curso el Máster en Análisis y Visualización de Datos Masivos en la UNIR.
+- **Desarrollo** con React, Next.js, TypeScript, Supabase y PostgreSQL.
+- **Datos** con SQL, Python, pandas y Power BI. Curso el Máster en Análisis y Visualización de Datos Masivos en la UNIR.
 
-## Aerometría · Selección de rutas aéreas en Chile
+## De la aplicación al análisis
 
-Si solo hubiera tiempo para estudiar cinco rutas cada semestre, ¿bastaría con elegir las de mayor tráfico? Con datos públicos de la JAC reconstruí once decisiones y comparé seis estrategias. La selección equilibrada superó la variación nacional de pasajeros en **41 de 55 casos**, frente a **31 de 55** al elegir por volumen.
+| Tema | La aplicación | El análisis |
+| --- | --- | --- |
+| **Cobros en una clínica** | **CRM veterinario.** Reúne agenda, fichas clínicas, presupuestos y cobros con enlaces de pago.<br>[Pantallas](https://frana00.github.io/desarrollo/#crm) | **Cierres de cobros**, con datos ficticios. Los comprobantes con pagos parciales sumaban el 55,3 % del saldo pendiente de junio.<br>[Panel](https://frana00.github.io/crm-veterinario-docs/) · [Código](https://github.com/frana00/crm-veterinario-docs) |
+| **Listas de espera en salud** | **Lista de espera clínica.** Un equipo registra quién espera hora y si aceptó la que se le ofreció.<br>[Pantallas](https://frana00.github.io/desarrollo/#lista-espera) | **Listas de espera no GES**, con datos del MINSAL. En 9 de los 29 Servicios de Salud subieron la mediana de espera y las cirugías pendientes.<br>[Panel](https://frana00.github.io/espera-no-ges-chile/) · [Código](https://github.com/frana00/espera-no-ges-chile) |
 
-Usé SQL y Python para preparar las series y comparar cinco modelos de pronóstico. El panel permite revisar los resultados por semestre y cambiar los criterios de selección.
+El código y los datos del CRM y de la lista de espera clínica son privados. Las capturas muestran las aplicaciones sin registros.
 
-**[Comparar estrategias](https://frana00.github.io/datos/aerometria/#backtesting)** · [Código y metodología](https://github.com/frana00/aerometria) · [Power BI y DAX](https://github.com/frana00/aerometria/tree/main/powerbi)
+## Más desarrollo
 
-## Listas de espera quirúrgica en Chile
+| Proyecto | Qué hace | Recursos |
+| --- | --- | --- |
+| **Cerámica Gres** · React, TypeScript, Supabase | Sitio de un taller con panel para publicar cursos, con horario, precio, estado y contacto de inscripción. | [Sitio](https://ceramicagres.cl/) · [Panel](https://frana00.github.io/desarrollo/#ceramica) |
+| **Matitas** · Next.js, TypeScript, Supabase | Catálogo de plantas que el equipo administra desde el teléfono. | [Sitio](https://matitas.cl/) · [Panel](https://frana00.github.io/desarrollo/#matitas) |
+| **Dogs Finder** · React Native, Expo | Aplicación móvil para avisar de perros perdidos y buscar alertas cercanas. Trabajo de fin de grado, en el que desarrollé el frontend. | [Código](https://github.com/frana00/dogs-finder) |
 
-Entre junio de 2025 y junio de 2026, la mediana nacional de espera bajó **20 días**, aunque las cirugías pendientes no GES aumentaron un **15,3 %**. ¿Qué pasó en cada Servicio de Salud?
-
-Extraje diez tablas de cinco informes del MINSAL con Python, comprobé los totales y comparé los períodos con SQL. En **9 de los 29 servicios** aumentaron tanto la mediana de espera como el número de cirugías pendientes.
-
-[![Evolución de las cirugías pendientes y la mediana de espera en Chile. Abrir el panel interactivo.](https://raw.githubusercontent.com/frana00/espera-no-ges-chile/main/panel.png)](https://frana00.github.io/espera-no-ges-chile/)
-
-**[Explorar el panel](https://frana00.github.io/espera-no-ges-chile/)** · [Código y fuentes](https://github.com/frana00/espera-no-ges-chile)
-
-## Otros análisis
+## Más análisis de datos
 
 | Proyecto | Hallazgo | Recursos |
 | --- | --- | --- |
-| **Error y aprendizaje** · Datos públicos | Fallar más al principio parecía ayudar a mejorar. La ventaja desapareció al comparar personas con un nivel similar. | [Panel](https://frana00.github.io/error-y-aprendizaje/) · [Código](https://github.com/frana00/error-y-aprendizaje) |
+| **Aerometría** · SQL, Python, Power BI | Combinar seis indicadores para elegir rutas aéreas acertó en 41 de 55 casos, frente a 31 al elegir por volumen. | [Panel](https://frana00.github.io/datos/aerometria/#backtesting) · [Código](https://github.com/frana00/aerometria) |
+| **Error y aprendizaje** · SQL, Python | Fallar más al principio parecía ayudar a mejorar. La ventaja desapareció al comparar personas con un nivel similar. | [Panel](https://frana00.github.io/error-y-aprendizaje/) · [Código](https://github.com/frana00/error-y-aprendizaje) |
 | **Marketing digital** · Simulación | El costo por cliente fue de $15.000 en búsqueda y $45.000 en prospección. | [Panel](https://frana00.github.io/marketing-conversiones/) · [Código](https://github.com/frana00/marketing-conversiones) |
-| **Cobros veterinarios** · Simulación | Excluir los comprobantes con pagos parciales ocultaba el 55,3 % del saldo pendiente de junio. | [Panel](https://frana00.github.io/crm-veterinario-docs/) · [Código](https://github.com/frana00/crm-veterinario-docs) |
-| **Estaciones de servicio** · Proyecto grupal | Las consultas de MySQL y MongoDB usaban filtros y criterios de agrupación distintos. | [Código](https://github.com/frana00/BDAGrupal) |
-
-## Desarrollo de software
-
-Desarrollé un CRM veterinario que reúne fichas clínicas, presupuestos y cobros. Usé ese flujo de trabajo para simular con datos ficticios cómo cambia el saldo de un comprobante cuando los abonos llegan en meses distintos.
-
-[Ver el CRM y otros proyectos de desarrollo ↗](https://frana00.github.io/desarrollo/#crm)
 
 <details>
 <summary><strong>English profile</strong></summary>
 
-I'm a computer engineer working in medical practice management and healthcare software development. I use SQL, Python, pandas and Power BI to investigate operational questions, from outstanding payments to surgical waiting times.
+I'm a computer engineer working in medical practice management and healthcare software development. I build web applications with React, Next.js, TypeScript and PostgreSQL, and use SQL, Python and Power BI to answer operational questions.
+
+I developed a veterinary CRM that brings together clinical records, quotes and payments, and an internal app that helps a medical team manage its waiting list. Their source code and data are private, so the portfolio shows screens without records.
 
 In [Aerometría](https://frana00.github.io/datos/#aerometria), I compared six ways to shortlist Chilean air routes. The balanced strategy beat national passenger growth in 41 of 55 selections, compared with 31 for traffic volume alone.
 
