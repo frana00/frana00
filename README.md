@@ -1,48 +1,115 @@
-[![Desarrollo web y análisis de datos · Abrir portfolio](cabecera.png)](https://frana00.github.io/)
+# ¡Hola! Soy Fran 👋
 
-**[Ver mi portfolio ↗](https://frana00.github.io/)** · [Desarrollo](https://frana00.github.io/desarrollo/) · [Datos](https://frana00.github.io/datos/)
+<div align="center">
 
-Soy ingeniera informática. Trabajo en la gestión de una consulta médica y desarrollo software para el sector salud. Me interesa el recorrido completo de un dato, desde que alguien lo registra en una aplicación hasta que aparece en un informe.
+**Data Analytics · Full-Stack Development · Visual Analytics**
 
-- **Desarrollo** con React, Next.js, TypeScript, Supabase y PostgreSQL.
-- **Datos** con SQL, Python, pandas y Power BI. Curso el Máster en Análisis y Visualización de Datos Masivos en la UNIR.
+[![GitHub](https://img.shields.io/badge/GitHub-frana00-181717?style=for-the-badge&logo=github)](https://github.com/frana00)
 
-## De la aplicación al análisis
+</div>
 
-| Tema | La aplicación | El análisis |
-| --- | --- | --- |
-| **Cobros en una clínica** | **CRM veterinario.** Reúne agenda, fichas clínicas, presupuestos y cobros con enlaces de pago.<br>[Pantallas](https://frana00.github.io/desarrollo/#crm) | **Cierres de cobros**, con datos ficticios. **¿Por qué aumentó el saldo pendiente si entró dinero?** Porque en junio se emitió más de lo que se cobró. Empezaría por los pagos parciales, que suman el 55,3 % de lo pendiente.<br>[Panel](https://frana00.github.io/crm-veterinario-docs/) · [Código](https://github.com/frana00/crm-veterinario-docs) |
-| **Listas de espera en salud** | **Lista de espera clínica.** Un equipo registra quién espera hora y si aceptó la que se le ofreció.<br>[Pantallas](https://frana00.github.io/desarrollo/#lista-espera) | **Listas de espera no GES**, con datos del MINSAL. **Si baja la mediana de espera, ¿la lista de cirugías va mejor?** No basta con ese dato. Empezaría por los 9 de 29 Servicios de Salud donde subieron la mediana y las cirugías pendientes.<br>[Panel](https://frana00.github.io/espera-no-ges-chile/) · [Código](https://github.com/frana00/espera-no-ges-chile) |
+---
 
-El código y los datos del CRM y de la lista de espera clínica son privados. Las capturas muestran las aplicaciones sin registros.
+## 🎓 Sobre mí
 
-## Más desarrollo
+Graduada en Ingeniería Informática y actualmente cursando el **Máster Universitario en Análisis y Visualización de Datos Masivos (Visual Analytics & Big Data)** en la [UNIR](https://www.unir.net/ingenieria/master-visual-analytics-big-data/).
 
-| Proyecto | Qué hace | Recursos |
-| --- | --- | --- |
-| **Cerámica Gres** · React, TypeScript, Supabase | Sitio de un taller con panel para publicar cursos, con horario, precio, estado y contacto de inscripción. | [Sitio](https://ceramicagres.cl/) · [Panel](https://frana00.github.io/desarrollo/#ceramica) |
-| **Matitas** · Next.js, TypeScript, Supabase | Catálogo de plantas que el equipo administra desde el teléfono. | [Sitio](https://matitas.cl/) · [Panel](https://frana00.github.io/desarrollo/#matitas) |
-| **Dogs Finder** · React Native, Expo | Aplicación móvil para avisar de perros perdidos y buscar alertas cercanas. Trabajo de fin de grado, en el que desarrollé el frontend. | [Código](https://github.com/frana00/dogs-finder) |
+Me apasiona transformar datos en decisiones y construir aplicaciones que realmente resuelvan problemas. Combino mi formación en análisis de datos con desarrollo full-stack para crear soluciones completas — desde el modelo de datos hasta la interfaz de usuario.
 
-## Más análisis de datos
+Cuando no estoy programando, probablemente estoy nadando 🏊‍♀️ o tomando café ☕.
 
-| Proyecto | Pregunta y hallazgo | Recursos |
-| --- | --- | --- |
-| **Aerometría** · SQL, Python, Power BI | **¿Basta con estudiar las rutas aéreas con más pasajeros?** No en los once semestres que reconstruí. Combinar seis indicadores acertó en 41 de 55 selecciones, frente a 31 al elegir por pasajeros. Lo usaría para decidir qué rutas estudiar primero. | [Panel](https://frana00.github.io/datos/aerometria/#backtesting) · [Código](https://github.com/frana00/aerometria) |
-| **Error y aprendizaje** · SQL, Python | **¿Aprendemos más cuando nos equivocamos?** En este juego, fallar más al principio parecía ayudar a mejorar. La ventaja desapareció al comparar personas con un nivel similar. | [Panel](https://frana00.github.io/error-y-aprendizaje/) · [Código](https://github.com/frana00/error-y-aprendizaje) |
-| **Marketing digital** · Simulación | **¿Qué campaña conviene potenciar para conseguir clientes?** Búsqueda. Cada cliente costó $15.000, frente a $45.000 en prospección, aunque sus clics eran más baratos. | [Panel](https://frana00.github.io/marketing-conversiones/) · [Código](https://github.com/frana00/marketing-conversiones) |
+## 🛠️ Tech Stack
 
-<details>
-<summary><strong>English profile</strong></summary>
+<div align="center">
 
-I'm a computer engineer working in medical practice management and healthcare software development. I build web applications with React, Next.js, TypeScript and PostgreSQL, and use SQL, Python and Power BI to answer operational questions.
+**Lenguajes**
 
-I developed a veterinary CRM that brings together clinical records, quotes and payments, and an internal app that helps a medical team manage its waiting list. Their source code and data are private, so the portfolio shows screens without records.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-In [Aerometría](https://frana00.github.io/datos/#aerometria), I asked whether picking the busiest Chilean air routes is enough when you can only study five per semester. Over the eleven semesters I reconstructed, it wasn't. Combining six indicators beat national passenger growth in 41 of 55 selections, compared with 31 for traffic volume alone.
+**Frontend**
 
-In my [analysis of Chile’s surgical waiting lists](https://github.com/frana00/espera-no-ges-chile), I found that 9 of 29 health services saw both median waiting times and pending surgeries increase, even as the national median fell.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-[Portfolio](https://frana00.github.io/) · [Interactive dashboards](https://frana00.github.io/datos/) · [Software projects](https://frana00.github.io/desarrollo/)
+**Backend & Data**
 
-</details>
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+</div>
+
+## 🚀 Proyectos destacados
+
+### 🐾 VetZoo — CRM Veterinario
+
+Plataforma integral de gestión para clínicas veterinarias, desarrollada con **React + TypeScript + Supabase**.
+
+Gestión completa de clientes, mascotas, citas, fichas clínicas, recetas, presupuestos, facturación, notificaciones y más — todo en una interfaz moderna y responsiva.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>🖥️ Desktop</strong></td>
+      <td align="center"><strong>📱 Móvil</strong></td>
+    </tr>
+    <tr>
+      <td><img src="assets/screenshots/vetzoo-dashboard.png" alt="VetZoo Desktop" width="600" /></td>
+      <td><img src="assets/screenshots/vetzoo-mobile.png" alt="VetZoo Mobile" width="200" /></td>
+    </tr>
+  </table>
+</div>
+
+**Tech:** React · TypeScript · Vite · Supabase · PostgreSQL
+
+### 📚 [IPMD Study Hub](https://ipmd.vercel.app/)
+
+Plataforma interactiva de estudio diseñada para masterizar conceptos de **Ingeniería de Procesado Masivo de Datos**. Una herramienta clave para mi formación en el Máster, integrando síntesis visuales y bases técnicas sobre Big Data.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>🖥️ Desktop</strong></td>
+      <td align="center"><strong>📱 Móvil</strong></td>
+    </tr>
+    <tr>
+      <td><img src="assets/screenshots/ipmd-desktop.png" alt="IPMD Desktop" width="600" /></td>
+      <td><img src="assets/screenshots/ipmd-mobile.png" alt="IPMD Mobile" width="200" /></td>
+    </tr>
+  </table>
+</div>
+
+**Tech:** React · Vite · SVG Architecture · Vercel
+
+## 📂 Otros proyectos
+
+| Proyecto | Descripción | Tech |
+|----------|-------------|------|
+| [Design Patterns](https://github.com/frana00/design-patterns) | Patrones de diseño con ejemplos prácticos | Java |
+| [TFG — Perros Perdidos](https://github.com/frana00/TFG-DogFinder) ✅ | App móvil para reporte y búsqueda de perros extraviados | React Native · Expo |
+| [**IPMD Study Hub**](https://ipmd.vercel.app/) | Dashboard de estudio interactivo sobre ecosistema Big Data | React · Vite |
+
+## 📊 Áreas de interés
+
+- 📈 Análisis y visualización de datos masivos
+- 🤖 Machine Learning & Data Science
+- 🌐 Desarrollo full-stack con enfoque en UX
+- 🏥 Software para el sector salud y veterinario
+
+## 📫 ¿Hablamos?
+
+¿Tienes un proyecto interesante, una idea o simplemente quieres charlar sobre datos y tecnología?  
+No dudes en contactarme.
+
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/frana00)
+
+---
+
+<div align="center">
+<sub>Hecho con café y curiosidad ☕✨</sub>
+</div>
