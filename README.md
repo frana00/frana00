@@ -11,8 +11,8 @@ Soy ingeniera informática. Trabajo en la gestión de una consulta médica y des
 
 | Tema | La aplicación | El análisis |
 | --- | --- | --- |
-| **Cobros en una clínica** | **CRM veterinario.** Reúne agenda, fichas clínicas, presupuestos y cobros con enlaces de pago.<br>[Pantallas](https://frana00.github.io/desarrollo/#crm) | **Cierres de cobros**, con datos ficticios. Los comprobantes con pagos parciales sumaban el 55,3 % del saldo pendiente de junio.<br>[Panel](https://frana00.github.io/crm-veterinario-docs/) · [Código](https://github.com/frana00/crm-veterinario-docs) |
-| **Listas de espera en salud** | **Lista de espera clínica.** Un equipo registra quién espera hora y si aceptó la que se le ofreció.<br>[Pantallas](https://frana00.github.io/desarrollo/#lista-espera) | **Listas de espera no GES**, con datos del MINSAL. En 9 de los 29 Servicios de Salud subieron la mediana de espera y las cirugías pendientes.<br>[Panel](https://frana00.github.io/espera-no-ges-chile/) · [Código](https://github.com/frana00/espera-no-ges-chile) |
+| **Cobros en una clínica** | **CRM veterinario.** Reúne agenda, fichas clínicas, presupuestos y cobros con enlaces de pago.<br>[Pantallas](https://frana00.github.io/desarrollo/#crm) | **Cierres de cobros**, con datos ficticios. **¿Por qué aumentó el saldo pendiente si entró dinero?** Porque en junio se emitió más de lo que se cobró. Empezaría por los pagos parciales, que suman el 55,3 % de lo pendiente.<br>[Panel](https://frana00.github.io/crm-veterinario-docs/) · [Código](https://github.com/frana00/crm-veterinario-docs) |
+| **Listas de espera en salud** | **Lista de espera clínica.** Un equipo registra quién espera hora y si aceptó la que se le ofreció.<br>[Pantallas](https://frana00.github.io/desarrollo/#lista-espera) | **Listas de espera no GES**, con datos del MINSAL. **Si baja la mediana de espera, ¿la lista de cirugías va mejor?** No basta con ese dato. Empezaría por los 9 de 29 Servicios de Salud donde subieron la mediana y las cirugías pendientes.<br>[Panel](https://frana00.github.io/espera-no-ges-chile/) · [Código](https://github.com/frana00/espera-no-ges-chile) |
 
 El código y los datos del CRM y de la lista de espera clínica son privados. Las capturas muestran las aplicaciones sin registros.
 
@@ -26,11 +26,11 @@ El código y los datos del CRM y de la lista de espera clínica son privados. La
 
 ## Más análisis de datos
 
-| Proyecto | Hallazgo | Recursos |
+| Proyecto | Pregunta y hallazgo | Recursos |
 | --- | --- | --- |
 | **Aerometría** · SQL, Python, Power BI | **¿Basta con estudiar las rutas aéreas con más pasajeros?** No en los once semestres que reconstruí. Combinar seis indicadores acertó en 41 de 55 selecciones, frente a 31 al elegir por pasajeros. Lo usaría para decidir qué rutas estudiar primero. | [Panel](https://frana00.github.io/datos/aerometria/#backtesting) · [Código](https://github.com/frana00/aerometria) |
-| **Error y aprendizaje** · SQL, Python | Fallar más al principio parecía ayudar a mejorar. La ventaja desapareció al comparar personas con un nivel similar. | [Panel](https://frana00.github.io/error-y-aprendizaje/) · [Código](https://github.com/frana00/error-y-aprendizaje) |
-| **Marketing digital** · Simulación | El costo por cliente fue de $15.000 en búsqueda y $45.000 en prospección. | [Panel](https://frana00.github.io/marketing-conversiones/) · [Código](https://github.com/frana00/marketing-conversiones) |
+| **Error y aprendizaje** · SQL, Python | **¿Aprendemos más cuando nos equivocamos?** En este juego, fallar más al principio parecía ayudar a mejorar. La ventaja desapareció al comparar personas con un nivel similar. | [Panel](https://frana00.github.io/error-y-aprendizaje/) · [Código](https://github.com/frana00/error-y-aprendizaje) |
+| **Marketing digital** · Simulación | **¿Qué campaña conviene potenciar para conseguir clientes?** Búsqueda. Cada cliente costó $15.000, frente a $45.000 en prospección, aunque sus clics eran más baratos. | [Panel](https://frana00.github.io/marketing-conversiones/) · [Código](https://github.com/frana00/marketing-conversiones) |
 
 <details>
 <summary><strong>English profile</strong></summary>
