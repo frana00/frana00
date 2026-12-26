@@ -28,7 +28,7 @@ El código y los datos del CRM y de la lista de espera clínica son privados. La
 
 | Proyecto | Hallazgo | Recursos |
 | --- | --- | --- |
-| **Aerometría** · SQL, Python, Power BI | Combinar seis indicadores para elegir rutas aéreas acertó en 41 de 55 casos, frente a 31 al elegir por volumen. | [Panel](https://frana00.github.io/datos/aerometria/#backtesting) · [Código](https://github.com/frana00/aerometria) |
+| **Aerometría** · SQL, Python, Power BI | **¿Basta con estudiar las rutas aéreas con más pasajeros?** No en los once semestres que reconstruí. Combinar seis indicadores acertó en 41 de 55 selecciones, frente a 31 al elegir por pasajeros. Lo usaría para decidir qué rutas estudiar primero. | [Panel](https://frana00.github.io/datos/aerometria/#backtesting) · [Código](https://github.com/frana00/aerometria) |
 | **Error y aprendizaje** · SQL, Python | Fallar más al principio parecía ayudar a mejorar. La ventaja desapareció al comparar personas con un nivel similar. | [Panel](https://frana00.github.io/error-y-aprendizaje/) · [Código](https://github.com/frana00/error-y-aprendizaje) |
 | **Marketing digital** · Simulación | El costo por cliente fue de $15.000 en búsqueda y $45.000 en prospección. | [Panel](https://frana00.github.io/marketing-conversiones/) · [Código](https://github.com/frana00/marketing-conversiones) |
 
@@ -39,7 +39,7 @@ I'm a computer engineer working in medical practice management and healthcare so
 
 I developed a veterinary CRM that brings together clinical records, quotes and payments, and an internal app that helps a medical team manage its waiting list. Their source code and data are private, so the portfolio shows screens without records.
 
-In [Aerometría](https://frana00.github.io/datos/#aerometria), I compared six ways to shortlist Chilean air routes. The balanced strategy beat national passenger growth in 41 of 55 selections, compared with 31 for traffic volume alone.
+In [Aerometría](https://frana00.github.io/datos/#aerometria), I asked whether picking the busiest Chilean air routes is enough when you can only study five per semester. Over the eleven semesters I reconstructed, it wasn't. Combining six indicators beat national passenger growth in 41 of 55 selections, compared with 31 for traffic volume alone.
 
 In my [analysis of Chile’s surgical waiting lists](https://github.com/frana00/espera-no-ges-chile), I found that 9 of 29 health services saw both median waiting times and pending surgeries increase, even as the national median fell.
 
